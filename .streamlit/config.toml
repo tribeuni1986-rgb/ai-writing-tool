@@ -1,0 +1,6 @@
+[server]
+# 自分のPCからだけ開けるようにする
+address = "localhost"
+
+[browser]
+gatherUsageStats = false

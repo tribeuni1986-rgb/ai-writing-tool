@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.env
+.streamlit/secrets.toml
+.pytest_cache/
+
+# 公開しないもの
+security-report.md
+.claude/settings.local.json
+.claude/app-security-check-workspace/
+.claude/skills/skill-creator
+.agents/
+skills-lock.json
